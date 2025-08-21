@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODSOFT - Web Development Internship</title>
+    <link rel="stylesheet" href="landing-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">CS</div>
+                    <h1>CODSOFT</h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <button onclick="scrollToSection('about')">About Program</button>
+                    <button onclick="scrollToSection('benefits')">Benefits</button>
+                    <button onclick="scrollToSection('testimonials')">Testimonials</button>
+                    <button onclick="scrollToSection('process')">Apply Now</button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <span class="menu-icon">☰</span>
+                    <span class="close-icon">✕</span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="nav-mobile" id="mobileNav">
+                <button onclick="scrollToSection('about')">About Program</button>
+                <button onclick="scrollToSection('benefits')">Benefits</button>
+                <button onclick="scrollToSection('testimonials')">Testimonials</button>
+                <button onclick="scrollToSection('process')">Apply Now</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Launch Your
+                        <span class="accent-text">Web Development</span>
+                        Career
+                    </h1>
+                    
+                    <p class="hero-description">
+                        Join CODSOFT's comprehensive internship program and transform your passion for coding into professional expertise.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">
+                            Apply Now
+                            <span class="arrow">→</span>
+                        </button>
+                        <button class="btn btn-secondary">Learn More</button>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-icon">⚡</div>
+                            <p class="stat-number">3</p>
+                            <p class="stat-label">Skill Levels</p>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-icon">👥</div>
+                            <p class="stat-number">500+</p>
+                            <p class="stat-label">Interns Trained</p>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-icon">🏆</div>
+                            <p class="stat-number">100%</p>
+                            <p class="stat-label">Certificate Rate</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="workspace-card">
+                        <img src="/placeholder.svg?height=256&width=400" alt="Web Development Workspace" class="workspace-img">
+                        <div class="features-list">
+                            <div class="feature">
+                                <div class="feature-dot"></div>
+                                <span>HTML, CSS & JavaScript</span>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-dot"></div>
+                                <span>React & Modern Frameworks</span>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-dot"></div>
+                                <span>Real-world Projects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Program Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Our Internship Program</h2>
+                    
+                    <p class="about-description">
+                        CODSOFT is a vibrant and diverse community that brings together individuals with similar objectives and ultimate goals. Our main focus is on creating opportunities that span various areas, including leadership development, learning, student engagement, and fostering shared interests.
+                    </p>
+
+                    <div class="features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h3>Hands-on Learning</h3>
+                                <p>Work on real projects that build your portfolio and demonstrate your skills to potential employers.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">🎯</div>
+                            <div class="feature-content">
+                                <h3>Flexible Structure</h3>
+                                <p>Choose from Level 1, 2, or 3 tasks based on your current skill level and comfort zone.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">💡</div>
+                            <div class="feature-content">
+                                <h3>Leadership Development</h3>
+                                <p>Through mentorship programs, workshops, and collaborative projects, we empower you to take on leadership roles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="levels-grid">
+                    <div class="level-card">
+                        <div class="level-number primary">1</div>
+                        <h3>Level 1</h3>
+                        <p>Portfolio, Landing Page, Calculator</p>
+                    </div>
+
+                    <div class="level-card">
+                        <div class="level-number accent">2</div>
+                        <h3>Level 2</h3>
+                        <p>Job Board, Quiz Maker</p>
+                    </div>
+
+                    <div class="level-card">
+                        <div class="level-number secondary">3</div>
+                        <h3>Level 3</h3>
+                        <p>E-commerce, Project Management</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title center">Why Choose CODSOFT?</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3>Career Growth</h3>
+                    <p>Accelerate your web development career with industry-relevant skills and real-world experience.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎓</div>
+                    <h3>Certification</h3>
+                    <p>Receive a completion certificate that validates your skills and enhances your professional profile.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Networking</h3>
+                    <p>Connect with like-minded individuals and build lasting professional relationships in the tech industry.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">💼</div>
+                    <h3>Placement Support</h3>
+                    <p>Get guidance and support in finding job opportunities that match your skills and career goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title center">What Our Interns Say</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"CODSOFT's internship program transformed my understanding of web development. The hands-on projects and mentorship were invaluable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Arjun Patel</h4>
+                            <p>Frontend Developer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The flexible structure allowed me to learn at my own pace while building real projects for my portfolio."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Full Stack Developer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"CODSOFT provided the perfect bridge between academic learning and industry requirements. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <h4>Rahul Kumar</h4>
+                            <p>Software Engineer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Process Section -->
+    <section id="process" class="application">
+        <div class="container">
+            <h2 class="section-title center">How to Apply</h2>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Choose Your Level</h3>
+                    <p>Select Level 1, 2, or 3 based on your current skills and experience.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Complete Tasks</h3>
+                    <p>Work on the assigned projects at your own pace with our guidance and resources.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Submit & Get Certified</h3>
+                    <p>Submit your completed projects and receive your completion certificate.</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Ready to Start Your Journey?</h3>
+                <p>Join hundreds of successful interns who have launched their careers with CODSOFT.</p>
+                <button class="btn btn-primary large">Apply Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">CS</div>
+                        <h3>CODSOFT</h3>
+                    </div>
+                    <p>Empowering the next generation of web developers through hands-on learning and mentorship.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Program</a></li>
+                        <li><a href="#benefits">Benefits</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#process">Apply Now</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@codsoft.in</p>
+                    <p>Website: www.codsoft.in</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 CODSOFT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="landing-script.js"></script>
+</body>
+</html>
